@@ -136,8 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "High thoughts must have high language."  —             ║
-║  Aristophanes                                            ║
+║  "My definition of success is control."  — Kenneth       ║
+║  Branagh                                                 ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
