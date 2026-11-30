@@ -136,8 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "My definition of success is control."  — Kenneth       ║
-║  Branagh                                                 ║
+║  "One never does wrong by doing right."  — Norman        ║
+║  Vincent Peale                                           ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
