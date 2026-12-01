@@ -136,8 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "One never does wrong by doing right."  — Norman        ║
-║  Vincent Peale                                           ║
+║  "He who knows how to wait need make no concessions."    ║
+║  — Sigmund Freud                                         ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
