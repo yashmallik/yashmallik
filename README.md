@@ -136,8 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "He who knows how to wait need make no concessions."    ║
-║  — Sigmund Freud                                         ║
+║  "Absurdity is the ecstasy of intellectualism."  —       ║
+║  Criss Jami                                              ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
