@@ -136,9 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "He who loses wealth loses much; he who loses a friend  ║
-║  loses more; but he that loses his courage loses all."   ║
-║  — Miguel de Cervantes                                   ║
+║  "From morning till night, we should never rely on a     ║
+║  single thing."  — Huang Po                              ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
