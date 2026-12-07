@@ -136,7 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "A leader leads by example, not by force."  — Sun Tzu   ║
+║  "The salvation of the world lies in the human heart."   ║
+║  — Vaclav Havel                                          ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
