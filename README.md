@@ -136,8 +136,9 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "Nothing is really work unless you would rather be      ║
-║  doing something else."  — James Matthew Barrie          ║
+║  "If you want to be happy, set a goal that commands      ║
+║  your thoughts, liberates your energy, and inspires      ║
+║  your hopes."  — Andrew Carnegie                         ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
