@@ -136,7 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "A goal is a dream with a deadline."  — Napoleon Hill   ║
+║  "You are not only responsible for what you say, but     ║
+║  also for what you do not say."  — Martin Luther         ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
