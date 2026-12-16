@@ -136,8 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "You are not only responsible for what you say, but     ║
-║  also for what you do not say."  — Martin Luther         ║
+║  "A dream you dream alone is only a dream. A dream you   ║
+║  dream together is reality."  — Yoko Ono                 ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
