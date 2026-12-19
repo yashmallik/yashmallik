@@ -136,9 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "Start the day with love, spend the day with love,      ║
-║  fill the day with love and end the day with love."  —   ║
-║  Sathya Sai Baba                                         ║
+║  "Others have seen what is and asked why. I have seen    ║
+║  what could be and asked why not"  — Pablo Picasso       ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
