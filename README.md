@@ -136,7 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "Facts are the enemy of truth."  — Miguel de Cervantes  ║
+║  "You are not only responsible for what you say, but     ║
+║  also for what you do not say."  — Martin Luther         ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
