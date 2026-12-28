@@ -136,8 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "It's your life-but only if you make it so."  —         ║
-║  Eleanor Roosevelt                                       ║
+║  "It is the power of thought that gives man power over   ║
+║  nature."  — Hans Christian Andersen                     ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
