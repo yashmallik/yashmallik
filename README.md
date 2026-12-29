@@ -136,8 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "It is the power of thought that gives man power over   ║
-║  nature."  — Hans Christian Andersen                     ║
+║  "The difference between winning and losing is most      ║
+║  often not quitting."  — Walt Disney                     ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
