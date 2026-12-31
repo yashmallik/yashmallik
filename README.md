@@ -136,8 +136,9 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "Failure is feedback. Learn from it and move on."  —    ║
-║  Jack Butcher                                            ║
+║  "If the grass is greener on the other side, maybe       ║
+║  that's because you're not taking good care of your      ║
+║  grass."  — Unknown                                      ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
