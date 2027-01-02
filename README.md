@@ -136,9 +136,8 @@ focus:
 ```
 ╔══════════════════════════════════════════════════════════╗
 ║                                                          ║
-║  "Most people achieved their greatest success one step   ║
-║  beyond what looked like their greatest failure."  —     ║
-║  Brian Tracy                                             ║
+║  "The less people know, the more stubbornly they know    ║
+║  it."  — Osho                                            ║
 ║                                                          ║
 ╚══════════════════════════════════════════════════════════╝
 ```
